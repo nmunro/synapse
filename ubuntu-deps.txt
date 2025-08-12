@@ -1,0 +1,5 @@
+build-essential
+libpq-dev
+curl
+tar
+gzip
